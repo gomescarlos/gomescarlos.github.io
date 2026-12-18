@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Construindo um Design System escalável | Carlos Henrique</title>
+<meta name="description" content="Hepta, o design system do Banco Sofisa Direto: manifesto, biblioteca de tokens e de componentes, e a aplicação no primeiro produto do banco a usá-lo.">
+<meta name="author" content="Carlos Henrique Gomes">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#101114">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="img/brand.png">
+<link rel="apple-touch-icon" href="img/brand.png">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="CH . GOMES">
+<meta property="og:title" content="Construindo um Design System escalável">
+<meta property="og:description" content="Hepta, o design system do Banco Sofisa Direto: do manifesto às bibliotecas de tokens e componentes.">
+<meta property="og:image" content="img/hepta-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Construindo um Design System escalável">
+<meta name="twitter:description" content="Hepta, o design system do Banco Sofisa Direto.">
+<meta name="twitter:image" content="img/hepta-cover.jpg">
+
+<link rel="preload" as="font" type="font/woff2" href="font/roboto-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="font/roboto-latin-700-normal.woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/case.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="topo">
+  <a class="brand" href="index.html" aria-label="CH . GOMES, voltar para a home">
+    <img src="img/brand.png" width="32" height="32" alt="" aria-hidden="true">
+    <span class="brand-mark"><span class="thin">CH</span><span class="bold"> . GOMES</span></span>
+  </a>
+
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu de navegação">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+
+  <nav class="nav" id="navMenu" aria-label="Navegação principal">
+    <a href="index.html#projetos">Projetos</a>
+    <a href="index.html#sobre">Sobre mim</a>
+    <a class="dl" href="curriculo-carlos-henrique-gomes.pdf" download>Currículo
+      <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+    </a>
+    <a class="ext" href="https://www.linkedin.com/in/gomescarlosdesigner/" target="_blank" rel="noopener">LinkedIn
+      <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+    </a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo" class="case-main">
+
+  <!-- ============================ CAPA ============================ -->
+  <section class="wrap case-hero reveal" aria-labelledby="titulo">
+    <a class="backlink" href="index.html#projetos">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      Voltar para projetos
+    </a>
+    <p class="case-eyebrow">Hepta Design System</p>
+    <h1 id="titulo">Construindo um Design System escalável</h1>
+    <p class="case-lead">O app do Sofisa Direto ganhava produtos novos sem um padrão comum de interface. O Hepta foi construído para dar a esse conjunto um vocabulário único, do manifesto às bibliotecas de tokens e componentes.</p>
+
+    <div class="cover">
+      <img src="img/hepta-cover.jpg" width="1440" height="859" alt="Marca do Hepta, design system do Banco Sofisa Direto" fetchpriority="high">
+    </div>
+
+    <dl class="meta">
+      <div class="meta-stack">
+        <div>
+          <dt>Empresa</dt>
+          <dd>Banco Sofisa Direto</dd>
+        </div>
+        <div>
+          <dt>Período</dt>
+          <dd>2021 e 2022</dd>
+        </div>
+      </div>
+      <div>
+        <dt>Meu papel</dt>
+        <dd>Conceber e construir o design system do banco, do manifesto às bibliotecas usadas pelo time</dd>
+      </div>
+      <div class="meta-entregas">
+        <dt>Entregas</dt>
+        <ul>
+          <li>Manifesto do sistema</li>
+          <li>Biblioteca de tokens</li>
+          <li>Biblioteca de componentes</li>
+          <li>Conjunto de ícones do app</li>
+          <li>Aplicação no primeiro produto</li>
+        </ul>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ============================ CONTEXTO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Contexto</p>
+      <h2>Vários produtos, nenhum padrão comum</h2>
+    </div>
+    <div class="prose">
+      <p>O aplicativo do Sofisa Direto vinha ganhando produtos novos, cada um desenhado no seu próprio tempo e com as suas próprias decisões de interface. Conforme o produto crescia, a inconsistência entre as features também se agravava, a ponto de parecer não se tratar do mesmo app de uma tela para outra.</p>
+      <p>Para resolver esse problema, nasceu o Hepta, um design system próprio do app, feito para padronizar os elementos visuais e, com eles, a experiência de quem usa o app.</p>
+    </div>
+  </section>
+
+  <!-- ============================ COMO FOI CONDUZIDO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Como foi conduzido</p>
+      <h2>Manifesto, tokens, elementos</h2>
+    </div>
+    <div class="numsteps">
+      <div class="numstep">
+        <div class="n">1</div>
+        <h3>Escrever o manifesto</h3>
+        <p>Antes de desenhar qualquer componente, defini por escrito o que o sistema é e o que ele não pode ser.</p>
+      </div>
+      <div class="numstep">
+        <div class="n">2</div>
+        <h3>Definir os tokens</h3>
+        <p>A camada de base que todo componente consome, de cor e tipografia a espaçamento, grid e sombra.</p>
+      </div>
+      <div class="numstep">
+        <div class="n">3</div>
+        <h3>Montar os elementos</h3>
+        <p>Os componentes que o time combina para montar qualquer tela, documentados na mesma biblioteca.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ MANIFESTO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">O manifesto</p>
+      <h2>Cinco princípios antes do primeiro componente</h2>
+    </div>
+    <div class="prose">
+      <p>A primeira entrega do Hepta foi um documento de uma página, um manifesto, que dá o critério para as decisões que vêm depois.</p>
+    </div>
+    <ul class="ticks two">
+      <li><strong>Propósito.</strong> Padronizar os elementos visuais do app e, com eles, a experiência.</li>
+      <li><strong>Caráter.</strong> Claro, objetivo e intencional, entre a tradição do banco e a modernidade do mercado.</li>
+      <li><strong>Confluência.</strong> Anda junto do branding do grupo Sofisa, sem contrariar os valores do banco.</li>
+      <li><strong>Vivacidade.</strong> Vivo e adaptável, aberto a melhorias e evoluções.</li>
+      <li><strong>Acessibilidade.</strong> Amigável ao maior número de clientes possível, inclusive pessoas com deficiência.</li>
+    </ul>
+    <figure class="shot shot-doc">
+      <img src="img/hepta-manifesto.jpg" width="1440" height="2037" alt="Página do manifesto do Hepta, com os cinco princípios e ilustrações do sistema" loading="lazy">
+      <figcaption>A página de abertura do sistema, entregue ao time junto com a biblioteca.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============================ TOKENS ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">A base</p>
+      <h2>Tokens</h2>
+    </div>
+    <div class="prose">
+      <p>O arquivo começa pela camada que todo componente consome. Nenhum desses valores é decidido dentro de uma tela.</p>
+    </div>
+    <ul class="ticks two">
+      <li><strong>Cores.</strong> Paleta de marca, neutros e cores de estado.</li>
+      <li><strong>Tipografia.</strong> Escala de tamanhos, pesos e usos.</li>
+      <li><strong>Espaçamento.</strong> Escala de espaços para margens e respiros.</li>
+      <li><strong>Grids.</strong> Colunas e margens das telas.</li>
+      <li><strong>Corner radius.</strong> Raios padrão dos componentes.</li>
+      <li><strong>Drop shadow.</strong> Níveis de elevação.</li>
+      <li><strong>Ícones.</strong> Conjunto completo usado no aplicativo.</li>
+    </ul>
+  </section>
+
+  <!-- ============================ ELEMENTOS ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">A biblioteca</p>
+      <h2>Elementos</h2>
+    </div>
+    <div class="prose">
+      <p>Sobre os tokens ficam os componentes prontos, com os estados já resolvidos. São eles que o time combina para montar qualquer tela do app.</p>
+    </div>
+    <div class="cards c3">
+      <div class="card">
+        <h3>Botões</h3>
+        <p>Hierarquias, tamanhos e estados, incluindo desabilitado e carregando.</p>
+      </div>
+      <div class="card">
+        <h3>Campos</h3>
+        <p>Entradas de texto e de valor, com rótulo, ajuda e mensagem de erro.</p>
+      </div>
+      <div class="card">
+        <h3>Seletores</h3>
+        <p>Escolhas simples e múltiplas, chaves e marcações.</p>
+      </div>
+      <div class="card">
+        <h3>Navegação</h3>
+        <p>Cabeçalhos, abas e barras de navegação do aplicativo.</p>
+      </div>
+      <div class="card">
+        <h3>Cards</h3>
+        <p>Blocos de conteúdo e de ação usados nas telas de produto.</p>
+      </div>
+      <div class="card">
+        <h3>Overlays</h3>
+        <p>Modais, alertas e folhas que aparecem sobre a tela.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FIGMA ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">A biblioteca completa</p>
+      <h2>O Hepta no Figma</h2>
+    </div>
+    <div class="prose">
+      <p>O arquivo abaixo é o mesmo que o time usa, com as páginas de tokens, de elementos e do manifesto.</p>
+    </div>
+    <div class="figma-embed">
+      <iframe title="Hepta, design system do Banco Sofisa Direto, no Figma"
+              src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Ffile%2FBoGcsv5B829vGwwcS4zYMz%2FHepta---Design-System"
+              allowfullscreen loading="lazy"></iframe>
+    </div>
+    <p class="embed-fallback">Se o arquivo não carregar aqui, ele também pode ser aberto em <a href="https://www.figma.com/file/BoGcsv5B829vGwwcS4zYMz/Hepta---Design-System" target="_blank" rel="noopener">uma aba do Figma</a> ou no <a href="https://www.behance.net/gallery/148457333/Hepta-Design-System-Banco-Sofisa-Direto" target="_blank" rel="noopener">Behance</a>.</p>
+  </section>
+
+  <!-- ============================ CONCLUSÃO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Conclusão</p>
+      <h2>O que o sistema mudou</h2>
+    </div>
+    <div class="prose">
+      <p>O Hepta estreou no <a href="case-cartao-sofisa.html">redesenho do cartão de crédito</a>, o primeiro produto do banco construído inteiro sobre ele.</p>
+    </div>
+    <div class="cards c2">
+      <div class="card">
+        <h3>Consistência no app inteiro</h3>
+        <p>Com tokens e elementos definidos em um só lugar, telas de produtos diferentes passaram a usar as mesmas cores, os mesmos espaçamentos e os mesmos componentes.</p>
+      </div>
+      <div class="card">
+        <h3>Um sistema aberto a evoluir</h3>
+        <p>O manifesto deixa explícito que o Hepta é vivo. Todo componente que não resolvia um caso real voltava ajustado para a biblioteca, em vez de virar exceção dentro do produto.</p>
+      </div>
+    </div>
+    <p class="nda">Projeto publicado originalmente no Behance. Esta foi a primeira versão do sistema, que depois foi expandida e documentada em Storybook, versões às quais não tenho mais acesso. Este case não traz indicadores de resultado porque as métricas de adoção ficaram com o banco e não sob meu acompanhamento.</p>
+  </section>
+
+  <!-- ============================ OUTROS PROJETOS ============================ -->
+  <section class="wrap" aria-labelledby="t-mais">
+    <h2 class="section-title more-title reveal" id="t-mais">Veja também</h2>
+    <div class="grid-others more-grid">
+      <a class="proj reveal" href="case-cartao-sofisa.html">
+        <div class="proj-thumb"><img src="img/oth-1.jpg" width="456" height="456" alt="Telas do app do Cartão Sofisa Direto" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="proj-client">Cartão Sofisa Direto</p>
+          <h3 class="proj-title">Reestruturando toda a interface de um produto</h3>
+        </div>
+      </a>
+      <a class="proj reveal" href="case-seguro-prestamista.html">
+        <div class="proj-thumb"><img src="img/sel-2.jpg" width="620" height="620" alt="Tela de proposta de crédito do Paraná Banco em um celular" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="proj-client">Seguro prestamista</p>
+          <h3 class="proj-title">Aumentando a confiança na contratação de seguro de crédito</h3>
+        </div>
+      </a>
+      <a class="proj reveal" href="case-agente-ia-no-chatbot.html">
+        <div class="proj-thumb"><img src="img/oth-4.jpg" width="456" height="456" alt="Conversa com agente de IA em um chatbot, vista em um celular" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="proj-client">Agente de AI no Chatbot</p>
+          <h3 class="proj-title">Pesquisa de produto que pauta decisão de negócio</h3>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================ CONTATO ============================ -->
+  <section class="wrap case-contact" id="contato" aria-labelledby="t-contato">
+    <div class="contact-card reveal">
+      <h2 id="t-contato">Bora conversar!</h2>
+      <div class="contact-row r1">
+        <button type="button" class="pill copy" data-copy="chgomes.pd@gmail.com" data-done="Email copiado">
+          <span class="ico-wrap"><svg class="ico-idle" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><svg class="ico-done" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="lbl">chgomes.pd@gmail.com</span>
+        </button>
+        <button type="button" class="pill copy" data-copy="+5511999590044" data-done="Telefone copiado">
+          <span class="ico-wrap"><svg class="ico-idle" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.2a9.2 9.2 0 1 0-7.97-4.6L2.8 21.2l4.68-1.2A9.16 9.16 0 0 0 12 21.2Z"/><path d="M9.1 8.2c.17-.4.35-.4.52-.41h.45c.15 0 .35-.03.53.4l.6 1.46c.06.15.02.32-.07.44l-.4.5c-.09.12-.1.26-.03.39.27.46.63.88 1.06 1.23.35.28.73.5 1.14.66.14.06.28.03.37-.08l.44-.52c.13-.15.27-.17.43-.1l1.48.7c.16.08.26.17.27.32.02.36-.14.72-.42.96-.3.26-.67.4-1.06.39-1.17-.08-2.73-.9-3.83-2-1.1-1.1-1.82-2.46-1.9-3.63a1.6 1.6 0 0 1 .42-1.1Z"/></svg><svg class="ico-done" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="lbl">(11) 99959-0044</span>
+        </button>
+      </div>
+      <div class="contact-row r2">
+        <a class="pill" href="https://www.linkedin.com/in/gomescarlosdesigner/" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a class="pill" href="curriculo-carlos-henrique-gomes.pdf" download>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+          Currículo
+        </a>
+        <a class="pill" href="https://www.instagram.com/gomescarlos/" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="built reveal">Este portfólio foi construído com Figma Design e Claude AI.</p>
+  <p class="reveal">Soli Deo Gloria</p>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>

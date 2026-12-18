@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reestruturando toda a interface de um produto | Carlos Henrique</title>
+<meta name="description" content="Redesenho completo da interface do cartão de crédito do Banco Sofisa Direto antes do lançamento, e o primeiro produto a usar o design system Hepta.">
+<meta name="author" content="Carlos Henrique Gomes">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#101114">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="img/brand.png">
+<link rel="apple-touch-icon" href="img/brand.png">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="CH . GOMES">
+<meta property="og:title" content="Reestruturando toda a interface de um produto">
+<meta property="og:description" content="Redesenho do cartão de crédito do Sofisa Direto antes do lançamento, primeiro produto a usar o design system Hepta.">
+<meta property="og:image" content="img/sofisa-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reestruturando toda a interface de um produto">
+<meta name="twitter:description" content="Redesenho do cartão de crédito do Sofisa Direto, no Banco Sofisa.">
+<meta name="twitter:image" content="img/sofisa-cover.jpg">
+
+<link rel="preload" as="font" type="font/woff2" href="font/roboto-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="font/roboto-latin-700-normal.woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/case.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="topo">
+  <a class="brand" href="index.html" aria-label="CH . GOMES, voltar para a home">
+    <img src="img/brand.png" width="32" height="32" alt="" aria-hidden="true">
+    <span class="brand-mark"><span class="thin">CH</span><span class="bold"> . GOMES</span></span>
+  </a>
+
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu de navegação">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+
+  <nav class="nav" id="navMenu" aria-label="Navegação principal">
+    <a href="index.html#projetos">Projetos</a>
+    <a href="index.html#sobre">Sobre mim</a>
+    <a class="dl" href="curriculo-carlos-henrique-gomes.pdf" download>Currículo
+      <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+    </a>
+    <a class="ext" href="https://www.linkedin.com/in/gomescarlosdesigner/" target="_blank" rel="noopener">LinkedIn
+      <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+    </a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo" class="case-main">
+
+  <!-- ============================ CAPA ============================ -->
+  <section class="wrap case-hero reveal" aria-labelledby="titulo">
+    <a class="backlink" href="index.html#projetos">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      Voltar para projetos
+    </a>
+    <p class="case-eyebrow">Cartão Sofisa Direto</p>
+    <h1 id="titulo">Reestruturando toda a interface de um produto</h1>
+    <p class="case-lead">O cartão de crédito já estava em desenvolvimento, sem padrão de interface definido. Redesenhei a jornada completa antes do lançamento, e ele foi o primeiro produto do banco a usar o design system Hepta.</p>
+
+    <div class="cover">
+      <img src="img/sofisa-cover.jpg" width="1440" height="859" alt="Conjunto de telas do cartão de crédito Sofisa Direto: solicitação, fatura, lançamentos e configurações" fetchpriority="high">
+    </div>
+
+    <dl class="meta">
+      <div class="meta-stack">
+        <div>
+          <dt>Empresa</dt>
+          <dd>Banco Sofisa Direto</dd>
+        </div>
+        <div>
+          <dt>Período</dt>
+          <dd>2021</dd>
+        </div>
+      </div>
+      <div>
+        <dt>Meu papel</dt>
+        <dd>Mapear as telas já desenvolvidas, propor o redesenho e conduzir o handoff com o desenvolvimento</dd>
+      </div>
+      <div class="meta-entregas">
+        <dt>Entregas</dt>
+        <ul>
+          <li>Mapeamento das telas existentes</li>
+          <li>Redesenho da jornada completa</li>
+          <li>Handoff</li>
+          <li>Acompanhamento da implementação</li>
+        </ul>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ============================ CONTEXTO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Contexto</p>
+      <h2>Um produto em construção, sem padrão de interface</h2>
+    </div>
+    <div class="prose">
+      <p>Quando o redesenho começou, o cartão de crédito ainda não estava no ar. O produto vinha sendo desenvolvido com <strong>pouca ou nenhuma padronização</strong> e com um acabamento visual abaixo do que o aplicativo já entregava nos outros produtos.</p>
+      <p>Na mesma época, eu estava desenvolvendo o <strong>Hepta</strong>, o design system do banco. O cartão foi o primeiro produto a usar o sistema, o que deu ao redesenho dois objetivos ao mesmo tempo: entregar uma interface consistente para o lançamento e colocar em produção, num produto real, o sistema que eu vinha construindo.</p>
+      <p>As duas frentes andaram juntas. Cada tela do cartão virava um teste do Hepta, e todo componente que não resolvia o caso real voltava ajustado para o sistema.</p>
+    </div>
+  </section>
+
+  <!-- ============================ O TRABALHO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Como foi conduzido</p>
+      <h2>Mapear, redesenhar, acompanhar</h2>
+    </div>
+    <div class="numsteps">
+      <div class="numstep">
+        <div class="n">1</div>
+        <h3>Mapear o que já existia</h3>
+        <p>Levantei todas as telas já desenvolvidas, para ter o inventário completo do produto antes de propor qualquer mudança.</p>
+      </div>
+      <div class="numstep">
+        <div class="n">2</div>
+        <h3>Redesenhar sobre o Hepta</h3>
+        <p>Reconstruí a jornada inteira com os componentes do design system que eu estava criando, em vez de corrigir tela a tela.</p>
+      </div>
+      <div class="numstep">
+        <div class="n">3</div>
+        <h3>Entregar e acompanhar</h3>
+        <p>Fiz o handoff para o time de desenvolvimento e acompanhei a implementação até o produto sair.</p>
+      </div>
+    </div>
+    <div class="prose">
+      <p>O mapeamento foi a etapa que ajudou a estruturar o trabalho, pois, uma vez com o inventário na mão, ficou claro que o problema não estava em telas isoladas, mas sim na falta de consistência entre elas.</p>
+    </div>
+  </section>
+
+  <!-- ============================ ONBOARDING ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Frente 1</p>
+      <h2>Solicitação, entrega e ativação</h2>
+    </div>
+    <div class="prose">
+      <p>A primeira frente cobre o período em que o cliente pede o cartão e fica esperando. Como não há nada a fazer além de aguardar a entrega do cartão, é onde a interface mais precisa de clareza nas informações.</p>
+      <p>Depois da solicitação, a tela de confirmação repete o <strong>endereço de entrega</strong>, o canal de envio e o <strong>prazo estimado</strong>, com acesso direto às perguntas frequentes. O acompanhamento continua dentro do app até a chegada do cartão.</p>
+    </div>
+    <figure class="shot shot-screens">
+      <img src="img/sof-ativacao.jpg" width="1918" height="1196" alt="Três telas do fluxo de ativação: dados do cartão, criação de senha e confirmação" loading="lazy">
+      <figcaption>A ativação em três passos: conferência dos dados do cartão, criação da senha e confirmação de que o cartão está pronto para uso.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============================ CARTÃO ATIVO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Frente 2</p>
+      <h2>A tela do cartão ativo</h2>
+    </div>
+    <div class="prose">
+      <p>Com o cartão ativo, a tela principal responde às três perguntas que o cliente faz com mais frequência, sem precisar navegar: <strong>quanto estou devendo</strong>, <strong>quanto ainda posso gastar</strong> e <strong>quando a fatura fecha</strong>.</p>
+    </div>
+    <figure class="shot shot-screens">
+      <img src="img/sof-cartao-ativo.jpg" width="1918" height="1428" alt="A mesma tela do cartão ativo em três estados da fatura: em aberto, fechada e vencida" loading="lazy">
+      <figcaption>A mesma tela em três estados. O bloco do topo muda de cor, de texto e de ação conforme a fatura está em aberto, fechada ou vencida, e o resto da tela permanece igual.</figcaption>
+    </figure>
+    <div class="cards c4">
+      <div class="card">
+        <h3>Faturas</h3>
+        <p>Histórico por mês, com lançamentos e status de pagamento.</p>
+      </div>
+      <div class="card">
+        <h3>Cartão virtual</h3>
+        <p>Geração e exclusão de cartão para compras online.</p>
+      </div>
+      <div class="card">
+        <h3>Bloqueio temporário</h3>
+        <p>Trava reversível, sem precisar cancelar o cartão.</p>
+      </div>
+      <div class="card">
+        <h3>Gerenciar limites</h3>
+        <p>Ajuste do limite a partir da própria tela do cartão.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FATURAS ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Frente 3</p>
+      <h2>Faturas e lançamentos</h2>
+    </div>
+    <div class="prose">
+      <p>A fatura é a tela mais consultada de um cartão, e também a que concentra mais estados. O redesenho organizou isso em três camadas.</p>
+    </div>
+    <ul class="ticks">
+      <li><strong>Navegação por mês.</strong> Abas no topo permitem andar entre faturas fechadas, a atual e as futuras, mantendo o contexto na mesma tela.</li>
+      <li><strong>Resumo com status.</strong> O bloco principal mostra a situação da fatura, o valor e, quando já paga, a data e o valor do pagamento.</li>
+      <li><strong>Lançamentos legíveis.</strong> Cada linha traz data, estabelecimento e valor, com a parcela indicada quando a compra é parcelada e os créditos destacados em sinal negativo.</li>
+    </ul>
+    <div class="prose">
+      <p>Completam a frente duas ações que tiram peso da central de atendimento: <strong>gerar a fatura em PDF</strong> direto do aplicativo e <strong>parcelar a fatura</strong>, que ganhou fluxo próprio no redesenho.</p>
+    </div>
+    <figure class="shot shot-screens">
+      <img src="img/sof-faturas.jpg" width="1918" height="1414" alt="Tela de fatura em três situações: paga, vencida e fechada, com abas de mês e lista de lançamentos" loading="lazy">
+      <figcaption>Fatura paga, vencida e fechada. A estrutura da tela não muda entre os estados: o que muda é o resumo do topo e o par de ações disponíveis.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============================ O RESTO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">O restante da jornada</p>
+      <h2>O que mais entrou no redesenho</h2>
+    </div>
+    <div class="prose">
+      <p>Além das três frentes principais, o arquivo cobre as configurações do cartão, com bloqueio temporário e gestão do cartão virtual, o fluxo de parcelamento da fatura, os estados de cartão recusado e o conjunto de ícones do aplicativo.</p>
+    </div>
+  </section>
+
+  <!-- ============================ FIGMA ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Jornada completa</p>
+      <h2>Todas as telas e fluxos no Figma</h2>
+    </div>
+    <div class="prose">
+      <p>O arquivo abaixo é o mesmo que foi entregue ao desenvolvimento, organizado por frente. Dá para navegar por todas as telas de cada fluxo.</p>
+    </div>
+    <div class="figma-embed">
+      <iframe title="Cartão de Crédito, jornada completa no Figma"
+              src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Ffile%2FcPf6RUFgfKhcKR5lKlRbwm%2FCart%25C3%25A3o-de-Cr%25C3%25A9dito---Jornada-Completa%3Fnode-id%3D0%253A1"
+              allowfullscreen loading="lazy"></iframe>
+    </div>
+    <p class="embed-fallback">Se o arquivo não carregar aqui, ele também pode ser aberto em <a href="https://www.figma.com/file/cPf6RUFgfKhcKR5lKlRbwm/Cart%C3%A3o-de-Cr%C3%A9dito---Jornada-Completa?node-id=0%3A1" target="_blank" rel="noopener">uma aba do Figma</a> ou no <a href="https://www.behance.net/gallery/148455767/Cartao-de-Crdito-Banco-Sofisa-Direto" target="_blank" rel="noopener">Behance</a>.</p>
+
+  </section>
+
+
+  <!-- ============================ CONCLUSÃO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Conclusão</p>
+      <h2>O que o redesenho mudou na entrega</h2>
+    </div>
+    <div class="prose">
+      <p>O cartão chegou ao ar com a jornada inteira desenhada no padrão do recém-criado design system.</p>
+    </div>
+    <div class="cards c2">
+      <div class="card">
+        <h3>Um handoff fechado</h3>
+        <p>O time de desenvolvimento recebeu todos os fluxos organizados por frente e com os estados já definidos, exigindo menos decisões de interface tomadas dentro do código.</p>
+      </div>
+      <div class="card">
+        <h3>O Hepta em produção</h3>
+        <p>O design system passou a ter um produto real rodando sobre ele, garantindo não apenas consistência dentro do produto, mas do ecossistema como um todo.</p>
+      </div>
+    </div>
+    <div class="prose">
+      <p>O acompanhamento até o lançamento fechou o ciclo. Entregar o arquivo e sair não garantiria que o desenho chegasse inteiro ao produto, e boa parte do trabalho nessa fase foi conferir a implementação tela a tela e ajustar o que o código mostrou que faltava.</p>
+    </div>
+    <p class="nda">Projeto de 2021, publicado originalmente no Behance. Este case não traz indicadores de resultado porque o redesenho foi entregue antes do lançamento do produto e as métricas posteriores não ficaram sob meu acompanhamento.</p>
+  </section>
+
+  <!-- ============================ OUTROS PROJETOS ============================ -->
+  <section class="wrap" aria-labelledby="t-mais">
+    <h2 class="section-title more-title reveal" id="t-mais">Veja também</h2>
+    <div class="grid-others more-grid">
+      <a class="proj reveal" href="case-seguro-prestamista.html">
+        <div class="proj-thumb"><img src="img/sel-2.jpg" width="620" height="620" alt="Tela de proposta de crédito do Paraná Banco em um celular" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="proj-client">Seguro prestamista</p>
+          <h3 class="proj-title">Aumentando a confiança na contratação de seguro de crédito</h3>
+        </div>
+      </a>
+      <a class="proj reveal" href="case-acr-fleet.html">
+        <div class="proj-thumb"><img src="img/oth-2.jpg" width="456" height="456" alt="Dashboard de produtividade de frota do ACR Fleet" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="proj-client">ACR Fleet</p>
+          <h3 class="proj-title">Segurança e eficiência de equipamentos industriais</h3>
+        </div>
+      </a>
+      <a class="proj reveal" href="case-agente-ia-no-chatbot.html">
+        <div class="proj-thumb"><img src="img/oth-4.jpg" width="456" height="456" alt="Conversa com agente de IA em um chatbot, vista em um celular" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="proj-client">Agente de AI no Chatbot</p>
+          <h3 class="proj-title">Pesquisa de produto que pauta decisão de negócio</h3>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================ CONTATO ============================ -->
+  <section class="wrap case-contact" id="contato" aria-labelledby="t-contato">
+    <div class="contact-card reveal">
+      <h2 id="t-contato">Bora conversar!</h2>
+      <div class="contact-row r1">
+        <button type="button" class="pill copy" data-copy="chgomes.pd@gmail.com" data-done="Email copiado">
+          <span class="ico-wrap"><svg class="ico-idle" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><svg class="ico-done" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="lbl">chgomes.pd@gmail.com</span>
+        </button>
+        <button type="button" class="pill copy" data-copy="+5511999590044" data-done="Telefone copiado">
+          <span class="ico-wrap"><svg class="ico-idle" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.2a9.2 9.2 0 1 0-7.97-4.6L2.8 21.2l4.68-1.2A9.16 9.16 0 0 0 12 21.2Z"/><path d="M9.1 8.2c.17-.4.35-.4.52-.41h.45c.15 0 .35-.03.53.4l.6 1.46c.06.15.02.32-.07.44l-.4.5c-.09.12-.1.26-.03.39.27.46.63.88 1.06 1.23.35.28.73.5 1.14.66.14.06.28.03.37-.08l.44-.52c.13-.15.27-.17.43-.1l1.48.7c.16.08.26.17.27.32.02.36-.14.72-.42.96-.3.26-.67.4-1.06.39-1.17-.08-2.73-.9-3.83-2-1.1-1.1-1.82-2.46-1.9-3.63a1.6 1.6 0 0 1 .42-1.1Z"/></svg><svg class="ico-done" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="lbl">(11) 99959-0044</span>
+        </button>
+      </div>
+      <div class="contact-row r2">
+        <a class="pill" href="https://www.linkedin.com/in/gomescarlosdesigner/" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a class="pill" href="curriculo-carlos-henrique-gomes.pdf" download>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+          Currículo
+        </a>
+        <a class="pill" href="https://www.instagram.com/gomescarlos/" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="built reveal">Este portfólio foi construído com Figma Design e Claude AI.</p>
+  <p class="reveal">Soli Deo Gloria</p>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>

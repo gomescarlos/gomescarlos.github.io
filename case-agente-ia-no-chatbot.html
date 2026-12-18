@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pesquisa de produto que pauta decisão de negócio | Carlos Henrique</title>
+<meta name="description" content="Discovery sobre a implementação de um agente de IA no chatbot do Paraná Banco: como a pesquisa mudou a pergunta de 'qual IA contratar' para 'o que precisamos construir antes'.">
+<meta name="author" content="Carlos Henrique Gomes">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#101114">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="img/brand.png">
+<link rel="apple-touch-icon" href="img/brand.png">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="CH . GOMES">
+<meta property="og:title" content="Pesquisa de produto que pauta decisão de negócio">
+<meta property="og:description" content="Discovery sobre IA no chatbot: como a pesquisa mudou a pergunta de 'qual IA contratar' para 'o que precisamos construir antes'.">
+<meta property="og:image" content="img/case-ia-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pesquisa de produto que pauta decisão de negócio">
+<meta name="twitter:description" content="Discovery sobre IA no chatbot, no Paraná Banco.">
+<meta name="twitter:image" content="img/case-ia-cover.jpg">
+
+<link rel="preload" as="font" type="font/woff2" href="font/roboto-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="font/roboto-latin-700-normal.woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/case.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="topo">
+  <a class="brand" href="index.html" aria-label="CH . GOMES, voltar para a home">
+    <img src="img/brand.png" width="32" height="32" alt="" aria-hidden="true">
+    <span class="brand-mark"><span class="thin">CH</span><span class="bold"> . GOMES</span></span>
+  </a>
+
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu de navegação">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+
+  <nav class="nav" id="navMenu" aria-label="Navegação principal">
+    <a href="index.html#projetos">Projetos</a>
+    <a href="index.html#sobre">Sobre mim</a>
+    <a class="dl" href="curriculo-carlos-henrique-gomes.pdf" download>Currículo
+      <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+    </a>
+    <a class="ext" href="https://www.linkedin.com/in/gomescarlosdesigner/" target="_blank" rel="noopener">LinkedIn
+      <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+    </a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo" class="case-main">
+
+  <!-- ============================ CAPA ============================ -->
+  <section class="wrap case-hero reveal" aria-labelledby="titulo">
+    <a class="backlink" href="index.html#projetos">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      Voltar para projetos
+    </a>
+    <p class="case-eyebrow">Agente de IA no Chatbot</p>
+    <h1 id="titulo">Pesquisa de produto que pauta decisão de negócio</h1>
+    <p class="case-lead">Uma entrega relevante para o negócio sem nenhuma tela desenhada.</p>
+
+    <div class="cover">
+      <img src="img/case-ia-cover.jpg" width="1440" height="810" alt="Mulher sentada no sofá, com expressão de frustração, olhando para o celular" fetchpriority="high">
+    </div>
+
+    <dl class="meta">
+      <div class="meta-stack">
+        <div>
+          <dt>Empresa</dt>
+          <dd>Paraná Banco</dd>
+        </div>
+        <div>
+          <dt>Área</dt>
+          <dd>Product Design · Pesquisa de produto</dd>
+        </div>
+      </div>
+      <div>
+        <dt>Meu papel</dt>
+        <dd>Product Designer responsável pela condução do discovery, de ponta a ponta</dd>
+      </div>
+      <div class="meta-entregas">
+        <dt>Entregas</dt>
+        <ul>
+          <li>Entrevistas com stakeholders</li>
+          <li>Benchmark de mercado</li>
+          <li>Definição do problema</li>
+          <li>Roadmap de 3 horizontes</li>
+          <li>Apresentação executiva</li>
+        </ul>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ============================ CONTEXTO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">O contexto</p>
+      <h2>O canal que deveria facilitar era o gargalo</h2>
+    </div>
+    <div class="prose">
+      <p>O usuário que tentava se autoatender pelo chatbot esbarrava em uma sequência de entraves: loops infinitos, bot que não entendia a solicitação, jornadas que quebravam no meio. O cliente, que já prefere o atendimento humano, ficava insatisfeito e sobrecarregava a central de atendimento.</p>
+      <p>Diante disso, o time de Performance de Canais levantou a implementação de IA no chatbot como possível solução. <strong>Minha missão não era simplesmente desenhar a solução que já tinham em mente</strong>, mas entender, junto às áreas interessadas, quais eram de fato as dores do usuário, ou seja, descobrir o problema antes de estruturarmos uma solução.</p>
+    </div>
+  </section>
+
+  <!-- ============================ OBJETIVOS ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Objetivos</p>
+      <h2>O que o estudo precisava entregar</h2>
+    </div>
+    <ul class="ticks two">
+      <li><strong>Levantar as principais dores</strong> dos usuários do chatbot.</li>
+      <li><strong>Definir o briefing do discovery:</strong> problema, personas e KPIs.</li>
+      <li><strong>Definir e validar soluções possíveis</strong> para as dores evidenciadas.</li>
+      <li><strong>Validar a hipótese de IA</strong> como solução e modernização do canal.</li>
+    </ul>
+  </section>
+
+  <!-- ============================ PÚBLICO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Público</p>
+      <h2>Para quem estávamos resolvendo</h2>
+    </div>
+    <div class="prose">
+      <p>O público que queríamos alcançar com a melhora do chatbot é o mais jovem e digitalizado, entre 25 e 50 anos, potencial cliente de produtos como FGTS e Crédito do Trabalhador, e com aderência a experiências de conversação digital.</p>
+      <p>A intenção de longo prazo era tornar o chatbot cada vez mais viável como canal de autoatendimento para esse público.</p>
+    </div>
+  </section>
+
+  <!-- ============================ DIAGNÓSTICO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Onde estávamos</p>
+      <h2>Quatro desafios que o canal carregava</h2>
+    </div>
+    <div class="cards c4">
+      <div class="card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4"/><circle cx="12" cy="9" r="2"/><path d="M6 21v-4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/><path d="M4 21h4"/><path d="M16 21h4"/></svg></div>
+        <h3>Chatbot em árvore de decisão</h3>
+        <p>Nenhum conceito de IA ou machine learning aplicado ao bot.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="m2 16 3 3 3-3"/><path d="M5 19v-4"/></svg></div>
+        <h3>Quebras em jornadas</h3>
+        <p>Loops recorrentes em fluxos como SMS e hotphone.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Alto custo de atendimento</h3>
+        <p>Índice de transbordo elevado gerava filas longas e piorava a qualidade.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5a1 1 0 0 1 1-1h4"/><path d="M4 17v2a1 1 0 0 0 1 1h4"/><path d="M15 4h4a1 1 0 0 1 1 1v2"/><path d="M15 20h4a1 1 0 0 0 1-1v-2"/><path d="M9 12h6"/></svg></div>
+        <h3>Autoatendimento inviável</h3>
+        <p>Fluxos fragmentados impediam o usuário de concluir a jornada no canal.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ HIPÓTESE ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">A hipótese</p>
+      <h2>IA é a solução dos nossos problemas?</h2>
+    </div>
+    <div class="prose">
+      <p>No papel, o ganho era evidente. Um agente de IA no chatbot poderia entregar soluções em menos tempo, aumentar a retenção do canal, reduzir custos de atendimento e otimizar o atendimento humano.</p>
+      <p>Mas antes de aceitar a hipótese, precisávamos responder: <strong>o que uma IA precisa para funcionar? Nós temos isso?</strong></p>
+    </div>
+
+    <div class="pillars">
+      <div class="pillars-top"><span class="dot"></span>O que sustenta um AI Agent</div>
+      <div class="pillars-grid">
+        <div class="pillar">
+          <h4>Base de conhecimento</h4>
+          <p>Robusta, detalhada e estruturada para treinamento da IA.</p>
+          <span class="state no">Não tínhamos</span>
+        </div>
+        <div class="pillar">
+          <h4>Integração de canais</h4>
+          <p>Para que haja acompanhamento da jornada do cliente.</p>
+          <span class="state no">Não tínhamos</span>
+        </div>
+        <div class="pillar">
+          <h4>Visão omnichannel</h4>
+          <p>Para que o cliente receba soluções reais em vez de mais um obstáculo.</p>
+          <span class="state no">Não tínhamos</span>
+        </div>
+        <div class="pillar">
+          <h4>Investimento de recursos</h4>
+          <p>Humanos e financeiros, para a evolução contínua da ferramenta.</p>
+          <span class="state partial">Insuficiente</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ DISCOVERY ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">O discovery</p>
+      <h2>Ouvir quem opera o canal todos os dias</h2>
+    </div>
+    <div class="prose">
+      <p>Conduzi entrevistas com os profissionais diretamente envolvidos no produto (design, performance de canais, engenharia e produto), somadas a uma dinâmica de <strong>Lightning Decision Jam</strong> para priorizar problemas de forma coletiva, e a uma entrevista de benchmark com uma empresa que já havia percorrido esse caminho.</p>
+      <p>As quatro conversas internas convergiram para o mesmo ponto, por caminhos diferentes.</p>
+    </div>
+
+    <div class="quotes">
+      <blockquote class="quote">
+        <p>Existem oportunidades de melhoria do formato atual do chatbot mesmo antes da implementação de um agente de IA.</p>
+        <footer><strong>Product Designer</strong><span>Time de Design</span></footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>A falta de uma estrutura robusta de dados impede até mesmo que consigamos definir e medir os principais problemas e virtudes do produto.</p>
+        <footer><strong>Performance de Canais</strong><span>Time de Canais</span></footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>A ausência de integração entre canais e de um CRM com visão omnichannel inviabiliza soluções mais complexas.</p>
+        <footer><strong>Desenvolvedor Backend</strong><span>Engenharia</span></footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>Não há recursos humanos suficientes no time de chatbot para manter uma melhoria contínua do canal, então o time fica limitado a suporte.</p>
+        <footer><strong>Product Manager</strong><span>Time de Produto</span></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============================ A VIRADA ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">A virada</p>
+      <h2>A maior dor do produto não era a falta de IA</h2>
+    </div>
+    <div class="prose">
+      <p>Ficou claro que o chatbot não sofria de um problema de inteligência, mas de <strong>um problema de fundação</strong>. As consequências desse problema explicavam os sintomas que o time queria resolver com IA.</p>
+    </div>
+
+    <div class="cause">
+      <p class="cause-root">Falta de estrutura de dados, visão omnichannel e integração entre canais</p>
+      <ul class="cause-list">
+        <li>Data lakes gerados sem padronização</li>
+        <li>Ausência de dashboards, funis detalhados e gestão de leads</li>
+        <li>Impossibilidade de rastrear a jornada do cliente</li>
+        <li>Quebra de jornadas em caso de transbordo</li>
+        <li>Falta de contexto para o atendente humano no transbordo</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================ IA SEM DADOS ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">A consequência</p>
+      <h2>Por que IA não funciona sem dados</h2>
+    </div>
+    <div class="prose">
+      <p>Implementar um agente de IA sobre essa base não resolveria os sintomas, apenas multiplicaria o custo deles.</p>
+    </div>
+    <div class="cards c2">
+      <div class="card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <h3>Não personaliza o atendimento</h3>
+        <p>Sem contexto e histórico, a IA não tem insumos para resolver o problema específico daquele cliente.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></div>
+        <h3>Não toma decisões assertivas</h3>
+        <p>Vira mais um obstáculo para o cliente, trazendo atrito em vez de resolução.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
+        <h3>Risco maior de erro e alucinação</h3>
+        <p>Pode gerar problemas graves para o banco e, na melhor das hipóteses, frustração para o cliente.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg></div>
+        <h3>Ineficiência aumenta custos</h3>
+        <p>Fornecedores de LLM cobram por token gasto em cada requisição, então a ineficiência vira custo recorrente sem retorno proporcional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ BENCHMARK ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Benchmark</p>
+      <h2>Como o PicPay se saiu com IA no chatbot</h2>
+    </div>
+    <div class="prose">
+      <p>Para testar a conclusão contra a realidade do mercado, entrevistei o gerente de IA do PicPay. O cenário de lá era o oposto do nosso: canais 100% integrados, visão omnichannel via CRM, posicionamento de tecnologia que visava ser referência em IA e uma squad dedicada exclusivamente a treinamento e otimização.</p>
+      <p>Mesmo assim, <strong>levaram meses até que a experiência do chatbot com IA fosse satisfatória</strong>. Quando chegou lá, o agente superou a performance da árvore de decisão e reduziu significativamente os custos de atendimento.</p>
+      <p>A conclusão foi: se quem já tinha a fundação pronta precisou de meses e de um time dedicado, começar sem fundação era <strong>uma decisão extremamente arriscada</strong>.</p>
+    </div>
+    <ul class="ticks two">
+      <li><strong>Base de conhecimento 100% curada</strong> para o treinamento do agente.</li>
+      <li><strong>Multiplicidade de agentes</strong> que se complementam e se retroalimentam com dados.</li>
+      <li><strong>Patrocínio forte da liderança</strong> e direcionamento claro de engenharia.</li>
+      <li><strong>Experiência do usuário primeiro</strong>, para reduzir o atrito entre cliente e máquina.</li>
+    </ul>
+  </section>
+
+  <!-- ============================ A RESPOSTA ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">A recomendação</p>
+      <h2>Então IA no chatbot é inviável?</h2>
+    </div>
+    <div class="prose">
+      <p><strong>Não. É viável e desejável</strong>, mas não sem antes passar por algumas etapas. Em vez de recomendar o abandono da ideia, transformei o pedido inicial em um caminho com ordem de dependência: cada etapa entrega valor sozinha e habilita a seguinte.</p>
+    </div>
+
+    <ol class="path">
+      <li class="step">
+        <div class="n">1</div>
+        <h4>Estruturação de dados</h4>
+        <ul><li>Organizar, padronizar e unificar</li><li>Viabilizar rastreabilidade</li><li>Garantir qualidade</li></ul>
+      </li>
+      <li class="step">
+        <div class="n">2</div>
+        <h4>Integração entre canais</h4>
+        <ul><li>Conectar fontes de interação</li><li>Padronizar interação com APIs</li><li>Eliminar transições cegas</li></ul>
+      </li>
+      <li class="step">
+        <div class="n">3</div>
+        <h4>CRM 360º</h4>
+        <ul><li>Consolidar histórico de casos</li><li>Permitir gestão de leads</li><li>Habilitar visão omnichannel</li></ul>
+      </li>
+      <li class="step">
+        <div class="n">4</div>
+        <h4>Base de conhecimento</h4>
+        <ul><li>Criar conteúdo curado</li><li>Centralizar infos de produtos</li><li>Preparar insumos para IA</li></ul>
+      </li>
+      <li class="step goal">
+        <div class="n">★</div>
+        <h4>IA no chatbot</h4>
+        <ul><li>Implementar AI Agents</li><li>Automatizar jornadas</li><li>Monitorar, treinar e evoluir</li></ul>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============================ POR ONDE COMEÇAR ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Priorização</p>
+      <h2>Por onde começar</h2>
+    </div>
+    <div class="prose">
+      <p>A parte mais importante da recomendação era logo o primeiro passo, porque frentes levantadas facilitam a melhoria contínua do chatbot <strong>mesmo sem nenhuma IA implementada</strong>.</p>
+      <p>Conforme levantado na dinâmica de Lightning Decision Jam com os profissionais envolvidos no canal, e corroborado pelo discovery, a prioridade passou a ser a estruturação de dados, somada à refatoração das jornadas mais problemáticas.</p>
+    </div>
+  </section>
+
+  <!-- ============================ ROADMAP ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Roadmap</p>
+      <h2>Três horizontes, considerando complexidade e impacto</h2>
+    </div>
+    <div class="horizons">
+      <div class="horizon">
+        <h3>Curto prazo <span class="tag">Fundação</span></h3>
+        <ul>
+          <li>Tratamento dos dados que vão para o data lake</li>
+          <li>Implementação de eventos para interações do usuário</li>
+          <li>Habilitar rastreabilidade da jornada do cliente</li>
+          <li>Refatoração de jornadas problemáticas (hotphone)</li>
+          <li>POCs com IA em jornadas isoladas de baixa complexidade (FAQ, Hiscon)</li>
+        </ul>
+      </div>
+      <div class="horizon">
+        <h3>Médio prazo <span class="tag">Integração</span></h3>
+        <ul>
+          <li>Integração 100% entre canais de atendimento</li>
+          <li>Jornadas fluidas do início ao fim, mesmo em caso de transbordo</li>
+          <li>Visão omnichannel real</li>
+          <li>CRM com visão 360º, gestão, qualificação e segmentação de leads</li>
+        </ul>
+      </div>
+      <div class="horizon">
+        <h3>Longo prazo <span class="tag">IA</span></h3>
+        <ul>
+          <li>Base de conhecimento curada, padronizada e preparada para IA</li>
+          <li>Pilotar os primeiros agentes com uma parte pequena da base</li>
+          <li>Estabelecer guardrails, regras de negócio e monitoração contínua</li>
+          <li>Implementar AI Agents também para o atendimento humano</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ BENEFÍCIOS ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Benefícios esperados</p>
+      <h2>O que se ganha durante o caminho</h2>
+    </div>
+    <div class="cards c2">
+      <div class="card">
+        <h3>Curto prazo</h3>
+        <ul class="ticks" style="margin-top:16px">
+          <li>Visibilidade da jornada do cliente</li>
+          <li>Dashboards ricos em informação</li>
+          <li>Funis detalhados e confiáveis</li>
+          <li>Menos loops e erros de roteamento</li>
+          <li>Maior assertividade nos atendimentos</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Médio e longo prazo</h3>
+        <ul class="ticks" style="margin-top:16px">
+          <li>Atendimento automatizado em fluxos complexos</li>
+          <li>Redução de custos operacionais</li>
+          <li>Respostas totalmente personalizadas</li>
+          <li>Melhor experiência do usuário</li>
+          <li>Transbordo menor e mais bem aproveitado</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ IMPACTO ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Impacto</p>
+      <h2>O que a pesquisa mudou</h2>
+    </div>
+    <div class="panel-dark">
+      <div class="outcomes">
+        <div class="outcome">
+          <strong>A pergunta<br>mudou</strong>
+          <span>De “qual IA contratar” para “o que precisamos construir antes”.</span>
+        </div>
+        <div class="outcome">
+          <strong>De feature<br>a roadmap</strong>
+          <span>Um pedido pontual virou um plano de três horizontes com ordem de dependência.</span>
+        </div>
+        <div class="outcome">
+          <strong>Investimento<br>preservado</strong>
+          <span>Evitou um projeto de alto custo recorrente que, sem fundação, teria alto risco de erro.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ RETROSPECTIVA ============================ -->
+  <section class="wrap case-section reveal">
+    <div class="sec-head">
+      <p class="sec-kicker">Retrospectiva</p>
+      <h2>O que eu levo desse projeto</h2>
+    </div>
+    <div class="prose">
+      <p>Esse foi o projeto em que mais ficou evidente para mim que <strong>a entrega de um designer nem sempre é uma tela</strong>. Aqui, a entrega foi uma decisão melhor informada, que só foi possível porque houve espaço para questionar a solução antes de executá-la.</p>
+      <p>Também aprendi o valor de dar uma resposta construtiva a uma hipótese que não se sustenta. Dizer apenas “é inviável” seria simplista. Traçar uma rota de atuação baseada em dados, mercado e estado atual do produto <strong>transformou a inviabilidade em planejamento para viabilidade</strong>.</p>
+      <p>Por fim, o benchmark foi o que deu peso à conclusão. Um argumento interno pode soar como resistência; <strong>a experiência de quem já tentou e levou meses para chegar lá é difícil de contestar</strong>.</p>
+    </div>
+
+    <p class="nda">Conteúdo adaptado e resumido para fins de portfólio. Nomes de pessoas entrevistadas, dados sensíveis, números internos e materiais proprietários do Paraná Banco foram omitidos.</p>
+  </section>
+
+  <!-- ============================ OUTROS PROJETOS ============================ -->
+  <section class="wrap" aria-labelledby="t-mais">
+    <h2 class="section-title more-title reveal" id="t-mais">Veja também</h2>
+    <div class="grid-others more-grid">
+      <a class="proj reveal" href="case-cartao-sofisa.html">
+        <div class="proj-thumb"><img src="img/oth-1.jpg" width="456" height="456" alt="Telas do app do Cartão Sofisa Direto" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="proj-client">Cartão Sofisa Direto</p>
+          <h3 class="proj-title">Reestruturando toda a interface de um produto</h3>
+        </div>
+      </a>
+      <a class="proj reveal" href="case-acr-fleet.html">
+        <div class="proj-thumb"><img src="img/oth-2.jpg" width="456" height="456" alt="Dashboard de produtividade de frota do ACR Fleet" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="proj-client">ACR Fleet</p>
+          <h3 class="proj-title">Segurança e eficiência de equipamentos industriais</h3>
+        </div>
+      </a>
+      <a class="proj reveal" href="case-hepta-design-system.html">
+        <div class="proj-thumb"><img src="img/oth-3.jpg" width="456" height="456" alt="Marca do Design System Hepta" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="proj-client">Hepta Design System</p>
+          <h3 class="proj-title">Construindo um Design System escalável</h3>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================ CONTATO ============================ -->
+  <section class="wrap case-contact" id="contato" aria-labelledby="t-contato">
+    <div class="contact-card reveal">
+      <h2 id="t-contato">Bora conversar!</h2>
+      <div class="contact-row r1">
+        <button type="button" class="pill copy" data-copy="chgomes.pd@gmail.com" data-done="Email copiado">
+          <span class="ico-wrap"><svg class="ico-idle" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><svg class="ico-done" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="lbl">chgomes.pd@gmail.com</span>
+        </button>
+        <button type="button" class="pill copy" data-copy="+5511999590044" data-done="Telefone copiado">
+          <span class="ico-wrap"><svg class="ico-idle" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.2a9.2 9.2 0 1 0-7.97-4.6L2.8 21.2l4.68-1.2A9.16 9.16 0 0 0 12 21.2Z"/><path d="M9.1 8.2c.17-.4.35-.4.52-.41h.45c.15 0 .35-.03.53.4l.6 1.46c.06.15.02.32-.07.44l-.4.5c-.09.12-.1.26-.03.39.27.46.63.88 1.06 1.23.35.28.73.5 1.14.66.14.06.28.03.37-.08l.44-.52c.13-.15.27-.17.43-.1l1.48.7c.16.08.26.17.27.32.02.36-.14.72-.42.96-.3.26-.67.4-1.06.39-1.17-.08-2.73-.9-3.83-2-1.1-1.1-1.82-2.46-1.9-3.63a1.6 1.6 0 0 1 .42-1.1Z"/></svg><svg class="ico-done" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="lbl">(11) 99959-0044</span>
+        </button>
+      </div>
+      <div class="contact-row r2">
+        <a class="pill" href="https://www.linkedin.com/in/gomescarlosdesigner/" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a class="pill" href="curriculo-carlos-henrique-gomes.pdf" download>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+          Currículo
+        </a>
+        <a class="pill" href="https://www.instagram.com/gomescarlos/" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="built reveal">Este portfólio foi construído com Figma Design e Claude AI.</p>
+  <p class="reveal">Soli Deo Gloria</p>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
