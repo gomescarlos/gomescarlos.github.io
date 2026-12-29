@@ -77,6 +77,9 @@ Regras que já foram corrigidas e não devem regredir:
 - Os cards de "Outros projetos" nunca podem ficar maiores que os de
   "Projetos selecionados". As duas grades caem para 2 colunas na mesma quebra (900px).
 - Os painéis de Experiência e Educação formal ficam sempre um acima do outro.
+- No celular, o painel de senha do PB Venda + precisa caber inteiro, do cadeado ao link
+  do LinkedIn. Abaixo de 700px o `.lock` fechado cresce com o conteúdo e só volta a 16:9
+  quando abre.
 - O botão do menu usa `flex-direction:column`, senão as três barras ficam lado a lado.
 
 Validar em 1440, 834 e 390 pixels. Conferir altura, overflow horizontal,

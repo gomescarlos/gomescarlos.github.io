@@ -85,6 +85,10 @@
   .lock-panel h3{font-size:16px;line-height:22px}
   .lock-panel p{font-size:13px;line-height:19px}
   .lock-form input{width:160px}
+  /* fechado, o quadro cresce até caber o painel inteiro; aberto, volta a 16:9 */
+  .lock:not(.is-open){display:grid;grid-template-columns:minmax(0,1fr);aspect-ratio:auto}
+  .lock:not(.is-open)::before{content:"";grid-area:1/1;padding-top:56.25%}
+  .lock:not(.is-open) .lock-panel{position:relative;grid-area:1/1}
 }
 @media (max-width:560px){
   .ev-grid{grid-template-columns:1fr}
