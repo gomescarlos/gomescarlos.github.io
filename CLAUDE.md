@@ -53,6 +53,10 @@ Verde de sucesso usado no gráfico de evolução dos testes: `#86e3ac`.
 
 ## Convenções
 
+- Raio dos botões: 12px nos grandes de fundo amarelo (`.lock-form button`) e 8px nos
+  menores (`.pill`, `.nav-toggle`, `.skip`). Text buttons, como os links do menu e o
+  `.backlink`, não têm fundo nem raio. Os botões dentro das animações reproduzem a
+  interface dos produtos e não seguem essa regra.
 - Reveal no scroll: classe `.reveal`, observada em `site.js`. Há uma rede de
   segurança (`atEnd`) que revela o que sobra no fim da página, porque o
   `rootMargin` negativo deixava o rodapé sem disparar.

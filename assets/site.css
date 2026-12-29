@@ -15,7 +15,7 @@
   --card:#1d2026;        /* header, cards, painéis     */
   --inset:#16181d;       /* painéis internos (Sobre)   */
   --row:#262931;         /* linhas de experiência      */
-  --pill:#444951;        /* botões pílula              */
+  --pill:#444951;        /* botões menores             */
   --pill-hover:#565c66;
   --txt:#f1f3f6;         /* texto primário             */
   --muted:#bec4cf;       /* texto secundário           */
@@ -46,8 +46,8 @@ svg{display:block;flex:none}
 
 .wrap{width:min(var(--container),100% - 48px);margin-inline:auto}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.skip{position:fixed;top:-100px;left:16px;z-index:200;background:var(--pill);color:#fff;padding:10px 16px;border-radius:10px;transition:top .2s var(--ease)}
-.skip:focus{top:16px}
+.skip{position:fixed;top:-100px;left:16px;z-index:200;background:var(--pill);color:#fff;padding:10px 16px;border-radius:8px;transition:top .2s var(--ease)}
+.skip:focus{top:16px;border-radius:8px}
 
 :focus-visible{outline:2px solid #8ab4ff;outline-offset:3px;border-radius:6px}
 
@@ -98,7 +98,7 @@ svg{display:block;flex:none}
 .nav a.dl:hover .ico{transform:translateY(2px)}
 .nav a.ext:hover .ico{transform:translate(2px,-2px)}
 
-.nav-toggle{display:none;width:40px;height:40px;border-radius:10px;flex-direction:column;align-items:center;justify-content:center;transition:background-color .2s var(--ease)}
+.nav-toggle{display:none;width:40px;height:40px;border-radius:8px;flex-direction:column;align-items:center;justify-content:center;transition:background-color .2s var(--ease)}
 .nav-toggle:hover{background:rgba(255,255,255,.07)}
 .nav-toggle .bar{display:block;width:20px;height:2px;background:var(--txt);border-radius:2px;transition:transform .3s var(--ease),opacity .2s var(--ease)}
 .nav-toggle .bar+.bar{margin-top:5px}
@@ -136,10 +136,10 @@ h1{font-size:40px;font-weight:700;line-height:46px;letter-spacing:-.04em;color:v
 .intro{font-size:14px;line-height:21px;color:var(--muted);margin-top:25px;max-width:576px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px}
 
-/* ---------- PÍLULAS ---------- */
+/* ---------- BOTÕES MENORES ---------- */
 .pill{
   display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 16px;
-  background:var(--pill);border-radius:999px;color:var(--txt);font-size:14px;line-height:1;
+  background:var(--pill);border-radius:8px;color:var(--txt);font-size:14px;line-height:1;
   transition:background-color .25s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease);
 }
 .pill svg{transition:transform .3s var(--ease)}
